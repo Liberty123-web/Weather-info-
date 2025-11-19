@@ -1,0 +1,138 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #8cc5db;
+}
+
+form {
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    width: 80%;
+    height: 90%;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+label{
+  font-size: 10px;
+  margin-bottom: 5px;
+}
+
+input{
+    width: 450px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    font-size: 16px;
+    /* margin-bottom: 5px; */
+}
+
+h1{
+    margin-bottom: 30px;
+}
+
+button{
+    width: 300px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: 0.65s;
+}
+
+button:hover{
+    background-color: #266d29;
+    transition: 0.65s;
+}
+
+h6{
+    color: red;
+    font-weight: 300;
+}
+
+h3{
+    color: green;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+
+@media screen and (max-width:500px) {
+    
+    input{
+        width: 250px;
+        height: 40px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        padding: 5px 10px;
+        font-size: 12px;
+        /* margin-bottom: 5px; */
+    }
+
+       button{
+        width: 200px;
+         height: 40px;
+         font-size: 12px;
+    }
+
+    h3{
+    color: green;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 10px;
+    margin-top: 10px;
+    }
+}
+
+@media screen and (max-width:350px) {
+
+
+        h1{
+        font-size: 25px;
+        margin-bottom: 10px;
+        }
+
+        input{
+        width: 200px;
+        height: 40px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        padding: 5px 10px;
+        font-size: 10px;
+        /* margin-bottom: 5px; */
+    }
+
+    button{
+        width: 200px;
+         height: 25px;
+         font-size: 12px;
+    }
+
+    h3{
+    color: green;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8px;
+    margin-top: 10px;
+    }
+
+}
+
+
